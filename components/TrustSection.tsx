@@ -5,12 +5,12 @@ import { ShieldCheck, Brain, HeartPulse, Stethoscope, Clock, Users } from "lucid
 import Image from "next/image";
 
 const pillars = [
-  { icon: ShieldCheck, label: "KPOTA Registered", desc: "Fully licensed under the Kenya Physiotherapists & Occupational Therapists Association." },
-  { icon: Brain, label: "Evidence-Based", desc: "Every treatment is grounded in current clinical research and best practice guidelines." },
-  { icon: HeartPulse, label: "Personalised Plans", desc: "No two bodies are alike. Your recovery plan is built around you — not a template." },
-  { icon: Stethoscope, label: "Modern Techniques", desc: "Manual therapy, dry needling, electrotherapy, and exercise rehabilitation." },
-  { icon: Clock, label: "Flexible Hours", desc: "Clinic and home-visit options including evenings and weekends." },
-  { icon: Users, label: "Patient First", desc: "You are heard, not hurried. Transparent, honest guidance at every step." },
+  { icon: ShieldCheck, label: "Ground experience", desc: "Fully trained under clinics verified by the Kenya Physiotherapists & Occupational Therapists Association." },
+  { icon: Brain, label: "Evidence-based", desc: "Every treatment is grounded in current clinical research and best practice guidelines." },
+  { icon: HeartPulse, label: "Personalised plans", desc: "No two bodies are alike. Your recovery plan is built around you — not a template." },
+  { icon: Stethoscope, label: "Modern techniques", desc: "Manual therapy, dry needling, electrotherapy, and exercise rehabilitation." },
+  { icon: Clock, label: "Flexible hours", desc: "Clinic and home-visit options including evenings and weekends." },
+  { icon: Users, label: "Patient first", desc: "You are heard, not hurried. Transparent, honest guidance at every step." },
 ];
 
 export default function TrustSection() {
@@ -36,8 +36,8 @@ export default function TrustSection() {
               <span className="text-[#C4622D] font-sans text-xs tracking-widest uppercase font-semibold">About Mahlon</span>
             </div>
             <h2 className="font-serif text-5xl md:text-6xl font-bold text-[#F5F0E8] leading-[1.1]">
-              Healing hands,<br />
-              <span className="italic text-[#C4622D]">human heart.</span>
+              Move Better,<br />
+              <span className="italic text-[#C4622D]">Live better</span>
             </h2>
           </motion.div>
 
@@ -47,7 +47,7 @@ export default function TrustSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <p className="text-[#D4C5A9] font-sans text-lg leading-relaxed mb-6">
-              Mahlon Obama is a passionate physiotherapist based in Karen, Nairobi — bringing evidence-based rehabilitation to clients across the city. With hands-on clinical experience and a genuine care for every patient's outcome, Mahlon has built a reputation for results that speak for themselves.
+              Mahlon Obama is a passionate physiotherapist based in Karen, Nairobi bringing evidence-based rehabilitation to clients across the city. With hands-on clinical experience and a genuine care for every patient's outcome,I have built a reputation for results that speak for themselves.
             </p>
             <div className="flex items-center gap-4">
               <div className="w-16 h-16 rounded-2xl overflow-hidden border-2 border-[#3D7A5C]">
@@ -94,7 +94,7 @@ export default function TrustSection() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#1C3A2E]/70 via-transparent to-transparent" />
           <div className="absolute left-10 bottom-10">
             <p className="font-serif italic text-[#F5F0E8] text-2xl md:text-3xl max-w-sm leading-snug">
-              "Every session is a step closer to the life you want to live."
+              "Every step forward is progress worth celebrating"
             </p>
             <div className="text-[#C4622D] font-sans text-sm mt-2 tracking-wide">— Mahlon Obama</div>
           </div>

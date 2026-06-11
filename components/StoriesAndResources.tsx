@@ -4,26 +4,26 @@ import { motion, AnimatePresence, useInView } from "framer-motion";
 import { ChevronLeft, ChevronRight, BookOpen, Clock, ArrowUpRight, Quote } from "lucide-react";
 
 const stories = [
-  { init: "SN", name: "Sarah N.", age: 34, cond: "ACL Reconstruction",
-    quote: "Mahlon didn't just fix my knee — he rebuilt my confidence. Back on the pitch and better than before.",
+  { init: "SN", name: "Sarah Ntinyari", age: 34, cond: "ACL Reconstruction",
+    quote: "This guy knows what he is doing..now i'm back on the pitch like i never left.",
     challenge: "Tore her ACL during football. Told she might never play again.",
     treatment: "12-week post-surgical rehab with progressive loading and neuromuscular control.",
-    outcome: "Returned to competitive football at full capacity within 14 weeks.", color: "#1C3A2E" },
-  { init: "JK", name: "James K.", age: 52, cond: "Chronic Lower Back Pain",
-    quote: "Six years of suffering ended in two months. I wish I had found Mahlon sooner.",
-    challenge: "Debilitating back pain for 6 years, limiting work and family life.",
+    outcome: "Returned to competitive football and normal practice at full capacity within 14 weeks.", color: "#1C3A2E" },
+  { init: "JK", name: "James Kisanya", age: 22, cond: "Chronic Lower Back Pain",
+    quote: "Man thanks..I didn't even remember how normal looks like. Shukran mzee.",
+    challenge: "Debilitating back pain for 7 months, limiting work and life.",
     treatment: "Core rehab, dry needling, and pain neuroscience education.",
     outcome: "90% pain reduction in 8 weeks. Returned to hiking and gardening.", color: "#C4622D" },
-  { init: "AW", name: "Amina W.", age: 67, cond: "Stroke Rehabilitation",
-    quote: "My mother is walking again. No words can express our gratitude.",
+  { init: "AW", name: "Amina W.", age: 28, cond: "Stroke Rehabilitation",
+    quote: "My mother is walking again..no words can express our gratitude.",
     challenge: "Significant left-sided weakness after stroke, couldn't walk independently.",
     treatment: "Intensive home-based neurological physiotherapy, motor relearning, gait training.",
     outcome: "Independent walking regained within 3 months.", color: "#2D5A44" },
 ];
 
 const resources = [
-  { title: "The Complete Guide to Lower Back Pain", tag: "Back Health", time: "8 min", emoji: "🔬", featured: true },
-  { title: "Posture Correction: Daily Habits That Work", tag: "Posture", time: "5 min", emoji: "🧘" },
+  { title: "The Complete Guide to Lower Back Pain", featured: true },
+  { title: "Posture Correction: Daily Habits That Work", tag: "Posture", time: "5 min", emoji: "🧘"},
   { title: "Sports Injury Prevention Strategies", tag: "Sports", time: "6 min", emoji: "⚽" },
   { title: "5 Stretches Every Office Worker Needs", tag: "Mobility", time: "4 min", emoji: "🖥️" },
   { title: "What to Do Between Physio Sessions", tag: "Recovery", time: "5 min", emoji: "💪" },
@@ -50,7 +50,7 @@ export default function StoriesAndResources() {
               </motion.div>
               <motion.h2 initial={{ opacity: 0, y: 30 }} animate={sInView ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.1 }}
                 className="font-serif text-5xl md:text-6xl font-bold text-[#1C3A2E] leading-[1.1]">
-                Real people.<br /><span className="italic text-[#C4622D]">Real results.</span>
+                Real people,<br /><span className="italic text-[#C4622D]">Real results.</span>
               </motion.h2>
             </div>
             <div className="flex gap-2">
@@ -149,7 +149,7 @@ export default function StoriesAndResources() {
                 <span className="text-[#C4622D] font-sans text-xs tracking-widest uppercase font-semibold">Featured Article</span>
                 <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#F5F0E8] mt-2 mb-4 leading-snug group-hover:text-[#C4622D] transition-colors">{resources[0].title}</h3>
                 <div className="flex items-center gap-1 text-[#D4C5A9]/60 text-sm font-sans group-hover:text-[#C4622D] group-hover:gap-2 transition-all">
-                  Read Guide <ArrowUpRight size={14} />
+                  Read Guide on Dr. Johnstone O. Achola page
                 </div>
               </div>
             </motion.div>

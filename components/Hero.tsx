@@ -11,7 +11,7 @@ export default function Hero() {
         {/* Top tag line */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          animate={{ opacity: 0, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="flex items-center gap-3 pt-12 mb-8"
         >
@@ -119,7 +119,7 @@ export default function Hero() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 1 }}
             >
-              <div className="font-serif font-bold text-[#1C3A2E] text-base">Mahlon Obama Nyaboke</div>
+              <div className="font-serif font-bold text-[#1C3A2E] text-base">Mahlon Obama</div>
               <div className="text-[#C4622D] font-sans text-xs tracking-widest uppercase mt-0.9">Physiotherapy</div>
               <div className="mt-2 flex gap-1">
                 {[...Array(5)].map((_, i) => (

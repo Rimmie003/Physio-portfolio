@@ -7,13 +7,13 @@ const services = [
   { icon: Dumbbell, num: "01", title: "Sports Injury Rehabilitation", short: "From injury to peak performance.",
     desc: "Targeted programs for acute and chronic sports injuries — ACL rehab, muscle tears, tendinopathies, and return-to-sport protocols. Built for athletes of every level.", tag: "Sports" },
   { icon: Scissors, num: "02", title: "Post-Surgical Recovery", short: "Phased rehab after your operation.",
-    desc: "Structured recovery following joint replacements, spinal surgery, rotator cuff repair, and more — aligned with your surgical team from prehab through full restoration.", tag: "Surgery" },
+    desc: "Structured recovery following joint replacements, spinal surgery, rotator cuff repair, and more , aligned with your surgical team from prehab through full restoration.", tag: "Surgery" },
   { icon: Zap, num: "03", title: "Pain Management", short: "Evidence-based relief, not just masking.",
-    desc: "Chronic and acute pain assessed holistically — back pain, headaches, nerve pain, fibromyalgia — treated with manual therapy, education, and progressive exercise.", tag: "Pain" },
+    desc: "Chronic and acute pain assessed holistically — back pain, headaches, nerve pain, fibromyalgia , treated with manual therapy, education, and progressive exercise.", tag: "Pain" },
   { icon: Brain, num: "04", title: "Stroke Rehabilitation", short: "Neurological recovery with compassion.",
-    desc: "Motor relearning, balance training, gait rehabilitation, and spasticity management for stroke survivors — patient, expert, and results-driven.", tag: "Neuro" },
+    desc: "Motor relearning, balance training, gait rehabilitation, and spasticity management for stroke survivors , patient, expert, and results-driven.", tag: "Neuro" },
   { icon: Move, num: "05", title: "Mobility Training", short: "Move better. Feel better. Age better.",
-    desc: "Targeted flexibility and mobility programs for stiff joints, poor posture, and restricted movement — for everyone from desk workers to older adults.", tag: "Mobility" },
+    desc: "Targeted flexibility and mobility programs for stiff joints, poor posture, and restricted movement for everyone from desk workers to older adults.", tag: "Mobility" },
   { icon: Home, num: "06", title: "Home-Based Therapy", short: "Clinic-quality care at your door.",
     desc: "Professional home visits across Nairobi — ideal for post-op patients, the elderly, or anyone who prefers the comfort and privacy of home treatment.", tag: "Home" },
 ];
@@ -29,7 +29,7 @@ export default function ServicesSection() {
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div>
-            <motion.div initial={{ opacity: 0, y: 15 }} animate={inView ? { opacity: 1, y: 0 } : {}}
+            <motion.div initial={{ opacity: 0, y: 15 }} animate={inView ? { opacity: 0, y: 0 } : {}}
               className="inline-block bg-[#1C3A2E]/10 rounded-full px-4 py-1.5 mb-5">
               <span className="text-[#1C3A2E] font-sans text-xs tracking-widest uppercase font-semibold">Specialisations</span>
             </motion.div>

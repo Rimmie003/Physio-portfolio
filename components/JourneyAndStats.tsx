@@ -3,10 +3,10 @@ import { useRef, useEffect, useState } from "react";
 import { motion, useInView } from "framer-motion";
 
 const steps = [
-  { num: "01", title: "Consultation", desc: "A relaxed conversation about your history, pain, lifestyle, and goals — building the foundation." },
+  { num: "01", title: "Consultation", desc: "A relaxed conversation about your history, pain, lifestyle, and goals to build the foundation." },
   { num: "02", title: "Assessment", desc: "Thorough biomechanical and movement analysis to find root causes, not just symptoms." },
   { num: "03", title: "Personalised Plan", desc: "A structured recovery roadmap built specifically for your body and timeline." },
-  { num: "04", title: "Treatment", desc: "Hands-on therapy, targeted exercises, and progressive loading — all evidence-based." },
+  { num: "04", title: "Treatment", desc: "Hands-on therapy, targeted exercises, and progressive loading..all evidence-based." },
   { num: "05", title: "Monitoring", desc: "Regular progress checks and plan adjustments to keep your recovery on track." },
   { num: "06", title: "Follow-Up", desc: "Long-term strategies to maintain your gains and prevent recurrence." },
 ];

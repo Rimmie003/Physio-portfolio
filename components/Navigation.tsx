@@ -38,7 +38,7 @@ export default function Navigation() {
           {/* Logo */}
           <a href="#" className="flex items-center gap-3 group">
             <div className="w-9 h-9 rounded-full bg-[#1C3A2E] flex items-center justify-center">
-              <span className="text-[#F5F0E8] font-serif font-bold text-sm">M</span>
+              <span className="text-[#F5F0E8] font-serif font-bold text-sm">M.O</span>
             </div>
             <div className="hidden sm:block">
               <div className="font-serif font-bold text-[#1C3A2E] text-sm leading-none tracking-wide">Mahlon Obama</div>
