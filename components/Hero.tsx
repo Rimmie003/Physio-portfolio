@@ -47,7 +47,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.5 }}
               className="font-sans text-[#6B6560] text-lg leading-relaxed mb-10 max-w-md"
             >
-            Physiotherapy grounded in evidence and tailored to you.I'm here to help you recover, move freely, and get back to living fully.
+            Physiotherapy grounded in evidence and tailored to you.I'm here to help you recover, move freely, and get back to living healthy.
             </motion.p>
 
             <motion.div

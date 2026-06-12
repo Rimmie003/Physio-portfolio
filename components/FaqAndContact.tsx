@@ -136,7 +136,7 @@ export default function FaqAndContact() {
             <motion.div initial={{ opacity: 0, x: 25 }} animate={contactInView ? { opacity: 1, x: 0 } : {}} transition={{ delay: 0.3 }}
               className="lg:col-span-3 bg-[#F5F0E8] rounded-3xl p-8 md:p-10">
               <h3 className="font-serif text-2xl font-bold text-[#1C3A2E] mb-1">Send a Message</h3>
-              <p className="text-[#6B6560] font-sans text-sm mb-8">Mahlon replies within 24 hours.</p>
+              <p className="text-[#6B6560] font-sans text-sm mb-8">Mahlon replies within 24 hours.(Whatsapp preffered)</p>
 
               <AnimatePresence>
                 {sent ? (
@@ -145,7 +145,7 @@ export default function FaqAndContact() {
                     <div className="w-16 h-16 rounded-full bg-[#1C3A2E]/10 flex items-center justify-center mx-auto mb-4">
                       <Send size={24} className="text-[#1C3A2E]" />
                     </div>
-                    <h4 className="font-serif font-bold text-[#1C3A2E] text-xl mb-2">Message Sent!</h4>
+                    <h4 className="font-serif font-bold text-[#1C3A2E] text-xl mb-2">Message Sent</h4>
                     <p className="text-[#6B6560] text-sm font-sans">Mahlon will be in touch shortly.</p>
                   </motion.div>
                 ) : (

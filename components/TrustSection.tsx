@@ -47,7 +47,7 @@ export default function TrustSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <p className="text-[#D4C5A9] font-sans text-lg leading-relaxed mb-6">
-              Mahlon Obama is a passionate physiotherapist based in Karen, Nairobi bringing evidence-based rehabilitation to clients across the city. With hands-on clinical experience and a genuine care for every patient's outcome,I have built a reputation for results that speak for themselves.
+              Mahlon Obama is a passionate licensed physiotherapist based in Karen, Nairobi bringing evidence-based rehabilitation to clients across the city. With hands-on clinical experience and a genuine care for every patient's outcome, who has built a reputation for results that speak for themselves.
             </p>
             <div className="flex items-center gap-4">
               <div className="w-16 h-16 rounded-2xl overflow-hidden border-2 border-[#3D7A5C]">
