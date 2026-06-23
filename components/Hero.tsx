@@ -119,8 +119,8 @@ export default function Hero() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 1 }}
             >
-              <div className="font-serif font-bold text-[#1C3A2E] text-base">Mahlon Obama</div>
-              <div className="text-[#C4622D] font-sans text-xs tracking-widest uppercase mt-0.9">Physiotherapy</div>
+              <div className="font-serif font-bold text-[#1C3A2E] text-base">NEXT STEP PHYSIO</div>
+              <div className="text-[#C4622D] font-sans text-xs tracking-widest uppercase mt-0.9">Home-based therapy</div>
               <div className="mt-2 flex gap-1">
                 {[...Array(5)].map((_, i) => (
                   <span key={i} className="text-[#C4622D] text-xs">★</span>
